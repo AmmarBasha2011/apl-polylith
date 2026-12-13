@@ -1,0 +1,20 @@
+{
+  "name": "polylith",
+  "package": "poetry-polylith-plugin",
+  "version": "1.0.0",
+  "title": "مكتبة polylith للغة APL",
+  "description": "مكتبة polylith للغة APL. كلمات عربية للغة APL تلف حزمة polylith.",
+  "entry": "polylith_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "poetry-polylith-plugin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "polylith"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-polylith"
+}
